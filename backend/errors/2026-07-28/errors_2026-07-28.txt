@@ -1,0 +1,2 @@
+[2026-07-28 17:19:13] [WARNING] [test] Test WARNING - buffered
+[2026-07-28 17:19:13] [ERROR] [test] Test ERROR - auto flushed to file
